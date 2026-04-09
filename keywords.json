@@ -1,0 +1,34 @@
+{
+  "_comment": "Relevance keyword config. Keywords are scored against (title + transcript) lowercased substring match. Edit these to match what you actually care about - the example here is tuned for AI agency / automation content.",
+  "high": [
+    "ai agency",
+    "ai automation agency",
+    "aaa",
+    "cold email",
+    "cold outreach",
+    "client acquisition",
+    "make.com",
+    "n8n",
+    "ai agent",
+    "ai workflow",
+    "case study"
+  ],
+  "medium": [
+    "automation",
+    "workflow",
+    "integration",
+    "claude",
+    "chatgpt",
+    "cursor",
+    "lead generation",
+    "saas"
+  ],
+  "low": [
+    "tutorial",
+    "how to",
+    "startup",
+    "api",
+    "webhook",
+    "business"
+  ]
+}

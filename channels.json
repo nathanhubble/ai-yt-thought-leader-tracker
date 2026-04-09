@@ -1,0 +1,26 @@
+{
+  "_comment": "YouTube channels to monitor. channel_id is required for RSS feeds. Find a channel_id by viewing the channel's RSS at youtube.com/feeds/videos.xml?user=USERNAME or by inspecting the channel page source.",
+  "channels": [
+    {
+      "name": "Liam Ottley",
+      "channel_id": "UCui4jxDaMb53Gdh-AZUTPAg",
+      "handle": "@LiamOttley",
+      "tags": ["ai-agency", "aaa", "ai-automation"],
+      "priority": "high"
+    },
+    {
+      "name": "Nick Saraev",
+      "channel_id": "UCbo-KbSjJDG6JWQ_MTZ_rNA",
+      "handle": "@NickSaraev",
+      "tags": ["ai-automation", "n8n", "make", "workflows"],
+      "priority": "high"
+    },
+    {
+      "name": "Nate Herk",
+      "channel_id": "UC2ojq-nuP8ceeHqiroeKhBA",
+      "handle": "@NateHerk",
+      "tags": ["ai-agency", "client-acquisition"],
+      "priority": "medium"
+    }
+  ]
+}
